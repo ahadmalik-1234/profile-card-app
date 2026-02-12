@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.container h1 {
+  margin-bottom: 30px;
+}
+
+/* GRID LAYOUT */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin: 10px 0 5px;
+}
+
+.card h4 {
+  color: gray;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.follow-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.unfollow-btn {
+  background-color: #dc3545;
+  color: white;
+}
